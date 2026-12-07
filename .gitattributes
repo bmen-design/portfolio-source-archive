@@ -1,0 +1,4 @@
+Canvas/** filter=lfs diff=lfs merge=lfs -text
+Cargo/** filter=lfs diff=lfs merge=lfs -text
+Wix/** filter=lfs diff=lfs merge=lfs -text
+Cargo/**/manifest.json !filter !diff !merge text
